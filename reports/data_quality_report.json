@@ -1,0 +1,138 @@
+{
+  "raw_profile": {
+    "row_count": 9994,
+    "column_count": 21,
+    "duplicate_rows": 0,
+    "columns": [
+      "Row ID",
+      "Order ID",
+      "Order Date",
+      "Ship Date",
+      "Ship Mode",
+      "Customer ID",
+      "Customer Name",
+      "Segment",
+      "Country",
+      "City",
+      "State",
+      "Postal Code",
+      "Region",
+      "Product ID",
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Profit"
+    ],
+    "dtypes": {
+      "Row ID": "int64",
+      "Order ID": "str",
+      "Order Date": "str",
+      "Ship Date": "str",
+      "Ship Mode": "str",
+      "Customer ID": "str",
+      "Customer Name": "str",
+      "Segment": "str",
+      "Country": "str",
+      "City": "str",
+      "State": "str",
+      "Postal Code": "str",
+      "Region": "str",
+      "Product ID": "str",
+      "Category": "str",
+      "Sub-Category": "str",
+      "Product Name": "str",
+      "Sales": "float64",
+      "Quantity": "int64",
+      "Discount": "float64",
+      "Profit": "float64"
+    },
+    "missing_values": {},
+    "numeric_summary": {
+      "Row ID": {
+        "count": 9994.0,
+        "mean": 4997.5,
+        "std": 2885.1636,
+        "min": 1.0,
+        "25%": 2499.25,
+        "50%": 4997.5,
+        "75%": 7495.75,
+        "max": 9994.0
+      },
+      "Sales": {
+        "count": 9994.0,
+        "mean": 229.858,
+        "std": 623.2451,
+        "min": 0.444,
+        "25%": 17.28,
+        "50%": 54.49,
+        "75%": 209.94,
+        "max": 22638.48
+      },
+      "Quantity": {
+        "count": 9994.0,
+        "mean": 3.7896,
+        "std": 2.2251,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 5.0,
+        "max": 14.0
+      },
+      "Discount": {
+        "count": 9994.0,
+        "mean": 0.1562,
+        "std": 0.2065,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.2,
+        "75%": 0.2,
+        "max": 0.8
+      },
+      "Profit": {
+        "count": 9994.0,
+        "mean": 28.6569,
+        "std": 234.2601,
+        "min": -6599.978,
+        "25%": 1.7288,
+        "50%": 8.6665,
+        "75%": 29.364,
+        "max": 8399.976
+      }
+    }
+  },
+  "cleaning_audit": {
+    "raw_rows": 9994,
+    "dropped_invalid_dates": 0,
+    "dropped_missing_critical": 0,
+    "dropped_exact_duplicates": 1,
+    "dropped_business_key_duplicates": 0,
+    "dropped_invalid_quantity": 0,
+    "dropped_invalid_sales": 0,
+    "dropped_invalid_discount": 0,
+    "dropped_invalid_ship_date": 0,
+    "dropped_date_filter": 0,
+    "flagged_sales_outliers": 1167,
+    "sales_iqr_upper_bound": 498.93,
+    "clean_rows": 9993,
+    "rows_removed_total": 1,
+    "retention_rate_pct": 99.99
+  },
+  "cleaned_dataset": {
+    "row_count": 9993,
+    "column_count": 35,
+    "remaining_missing_values": {},
+    "date_range": {
+      "min_order_date": "2014-01-03",
+      "max_order_date": "2017-12-30"
+    },
+    "total_sales": 2296919.49,
+    "total_profit": 286409.08,
+    "total_quantity": 37871,
+    "unique_orders": 5009,
+    "unique_customers": 793,
+    "unique_products": 1862
+  }
+}

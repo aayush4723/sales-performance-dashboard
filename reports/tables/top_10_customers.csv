@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,revenue,profit,orders,quantity,revenue_share_pct,cumulative_share_pct
+SM-20320,Sean Miller,Home Office,25043.05,-1980.74,5,50,1.09,1.09
+TC-20980,Tamara Chand,Corporate,19052.22,8981.32,5,42,0.83,1.92
+RB-19360,Raymond Buch,Consumer,15117.34,6976.1,6,71,0.66,2.58
+TA-21385,Tom Ashbrook,Home Office,14595.62,4703.79,4,36,0.64,3.22
+AB-10105,Adrian Barton,Consumer,14473.57,5444.81,10,73,0.63,3.85
+KL-16645,Ken Lonsdale,Consumer,14175.23,806.85,12,113,0.62,4.47
+SC-20095,Sanjit Chand,Consumer,14142.33,5757.41,9,87,0.62,5.09
+HL-15040,Hunter Lopez,Consumer,12873.3,5622.43,6,50,0.56,5.65
+SE-20110,Sanjit Engle,Consumer,12209.44,2650.68,11,78,0.53,6.18
+CC-12370,Christopher Conant,Consumer,12129.07,2177.05,5,34,0.53,6.71

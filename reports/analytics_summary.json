@@ -1,0 +1,73 @@
+{
+  "kpis": {
+    "total_revenue": 2296919.49,
+    "total_gross_sales": 2863533.08,
+    "total_profit": 286409.08,
+    "profit_margin_pct": 12.47,
+    "total_orders": 5009,
+    "total_line_items": 9993,
+    "total_quantity": 37871,
+    "average_order_value": 458.56,
+    "unique_customers": 793,
+    "unique_products": 1862,
+    "avg_discount_pct": 15.62
+  },
+  "audit": {
+    "raw_rows": 9994,
+    "dropped_invalid_dates": 0,
+    "dropped_missing_critical": 0,
+    "dropped_exact_duplicates": 1,
+    "dropped_business_key_duplicates": 0,
+    "dropped_invalid_quantity": 0,
+    "dropped_invalid_sales": 0,
+    "dropped_invalid_discount": 0,
+    "dropped_invalid_ship_date": 0,
+    "dropped_date_filter": 0,
+    "flagged_sales_outliers": 1167,
+    "sales_iqr_upper_bound": 498.93,
+    "clean_rows": 9993,
+    "rows_removed_total": 1,
+    "retention_rate_pct": 99.99
+  },
+  "sqlite_reconciliation": {
+    "sqlite_db_path": "C:\\Users\\aayus\\Downloads\\Python Project\\data\\processed\\retail_sales_mirror.sqlite",
+    "table_row_counts": {
+      "dim_customers": 793,
+      "dim_products": 1862,
+      "dim_locations": 632,
+      "fact_sales": 9993
+    },
+    "sql_kpis": {
+      "total_revenue": 2296919.49,
+      "total_profit": 286409.08,
+      "total_orders": 5009,
+      "total_quantity": 37871,
+      "average_order_value": 458.56
+    },
+    "top_region_sql": {
+      "region": "West",
+      "revenue": 725457.82,
+      "rank": 1
+    }
+  },
+  "oracle_load_counts": null,
+  "exported_csvs": {
+    "retail_sales_cleaned": "C:\\Users\\aayus\\Downloads\\Python Project\\data\\processed\\retail_sales_cleaned.csv",
+    "dim_customers": "C:\\Users\\aayus\\Downloads\\Python Project\\data\\processed\\dim_customers.csv",
+    "dim_products": "C:\\Users\\aayus\\Downloads\\Python Project\\data\\processed\\dim_products.csv",
+    "dim_locations": "C:\\Users\\aayus\\Downloads\\Python Project\\data\\processed\\dim_locations.csv",
+    "fact_sales": "C:\\Users\\aayus\\Downloads\\Python Project\\data\\processed\\fact_sales.csv"
+  },
+  "data_quality_reports": [
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\data_quality_report.md",
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\data_quality_report.json"
+  ],
+  "charts": [
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\figures\\01_monthly_revenue_profit_trend.png",
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\figures\\02_regional_performance.png",
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\figures\\03_category_subcategory_performance.png",
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\figures\\04_top10_products.png",
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\figures\\05_discount_vs_profit_margin.png",
+    "C:\\Users\\aayus\\Downloads\\Python Project\\reports\\figures\\06_customer_segment_contribution.png"
+  ]
+}

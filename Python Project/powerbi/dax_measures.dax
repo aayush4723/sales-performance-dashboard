@@ -1,0 +1,77 @@
+-- =============================================================================
+-- File: powerbi/dax_measures.dax
+-- Purpose: Core DAX Measures for Sales Performance Dashboard (Power BI)
+-- Model: Star Schema (fact_sales + dim_customers + dim_products + dim_locations + Dim_Date)
+-- =============================================================================
+
+-- 1. Core Financial & Volume KPIs
+Total Revenue = SUM(fact_sales[sales])
+
+Total Gross Sales = SUM(fact_sales[gross_sales])
+
+Total Profit = SUM(fact_sales[profit])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0)
+
+Total Orders =
+DISTINCTCOUNT(fact_sales[order_id])
+
+Total Quantity =
+SUM(fact_sales[quantity])
+
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Average Discount % =
+AVERAGE(fact_sales[discount])
+
+-- 2. Time Intelligence Measures (Requires Dim_Date marked as Date Table)
+Previous Period Revenue =
+CALCULATE(
+    [Total Revenue],
+    DATEADD(Dim_Date[Date], -1, MONTH)
+)
+
+Revenue Growth =
+[Total Revenue] - [Previous Period Revenue]
+
+Revenue Growth % =
+DIVIDE(
+    [Total Revenue] - [Previous Period Revenue],
+    [Previous Period Revenue],
+    BLANK()
+)
+
+Previous Year Revenue =
+CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR(Dim_Date[Date])
+)
+
+YoY Revenue Growth % =
+DIVIDE(
+    [Total Revenue] - [Previous Year Revenue],
+    [Previous Year Revenue],
+    BLANK()
+)
+
+-- 3. Product & Share Measures
+Top Product Revenue =
+MAXX(
+    VALUES(dim_products[product_name]),
+    [Total Revenue]
+)
+
+Revenue Share % =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(fact_sales)),
+    0
+)
+
+Loss Making Line Items =
+CALCULATE(
+    COUNTROWS(fact_sales),
+    fact_sales[profit] < 0
+)
