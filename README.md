@@ -1,6 +1,10 @@
 # Sales Performance Dashboard — Retail & E-Commerce Analytics
 
-An end-to-end, industry-grade retail analytics project built with **Python (Pandas, NumPy, Matplotlib, Seaborn)**, **Oracle SQL & PL/SQL**, **SQLite Reconciliation**, and **Power BI (DAX & Power Query)**.
+An end-to-end, industry-grade retail analytics project built with **Python (Pandas, NumPy, Matplotlib, Seaborn)**, **Oracle SQL & PL/SQL**, **SQLite Reconciliation**, **Power BI (DAX & Power Query)**, and **Streamlit**.
+
+- **Live Streamlit App**: https://sales-performance-dashboard-nn8h6zblejcggep5fafggk.streamlit.app/
+- **Project Demo Video**: https://drive.google.com/file/d/1XJGoou8XvsNVGicrhgpUzEuLceNN6OPk/view?usp=sharing
+- **Final Report**: [Aayush_Sharma_HCL_Data_Analyst_Sales_Performance_Report.docx](Aayush_Sharma_HCL_Data_Analyst_Sales_Performance_Report.docx)
 
 ---
 
